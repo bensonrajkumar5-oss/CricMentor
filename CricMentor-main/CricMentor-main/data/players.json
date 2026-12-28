@@ -1,0 +1,427 @@
+[
+ {
+  "id": "dhoni",
+  "name": "MS Dhoni",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Wicketkeeper-batter",
+  "batting": "Right-handed",
+  "bowling": "Right-arm medium",
+  "asOf": "Final career figures (retired 2020)",
+  "source": "ESPNcricinfo career record",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    90,
+    "4,876",
+    "38.09",
+    6
+   ],
+   [
+    "ODI",
+    350,
+    "10,773",
+    "50.57",
+    10
+   ],
+   [
+    "T20I",
+    98,
+    "1,617",
+    "37.60",
+    0
+   ]
+  ],
+  "achievements": [
+   "Captained India to the 2007 T20 World Cup, 2011 World Cup and 2013 Champions Trophy",
+   "Led Chennai Super Kings to multiple IPL titles",
+   "Renowned for lightning stumpings and finishing chases"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "kohli",
+  "name": "Virat Kohli",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Top-order batter",
+  "batting": "Right-handed",
+  "bowling": "Right-arm medium",
+  "asOf": "19 December 2026",
+  "source": "Wikipedia and Business Today; Test/T20I are final",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    123,
+    "9,230",
+    "46.85",
+    30
+   ],
+   [
+    "ODI",
+    "—",
+    "15,449",
+    "—",
+    57
+   ],
+   [
+    "T20I",
+    125,
+    "4,188",
+    "48.69",
+    1
+   ]
+  ],
+  "achievements": [
+   "2011 World Cup and 2024 T20 World Cup winner",
+   "Most ODI centuries in men's cricket",
+   "Fastest to 15,000 ODI runs"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "rohit",
+  "name": "Rohit Sharma",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Opening batter",
+  "batting": "Right-handed",
+  "bowling": "Right-arm off break",
+  "asOf": "19 December 2026",
+  "source": "Wikipedia (Cricinfo figures); Test/T20I are final",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    67,
+    "4,301",
+    "40.57",
+    12
+   ],
+   [
+    "ODI",
+    299,
+    "12,470",
+    "49.28",
+    37
+   ],
+   [
+    "T20I",
+    159,
+    "4,231",
+    "32.05",
+    5
+   ]
+  ],
+  "achievements": [
+   "Highest men's ODI score: 264",
+   "Three ODI double centuries",
+   "Captain of the 2024 T20 World Cup winning side"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "sachin",
+  "name": "Sachin Tendulkar",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Batter",
+  "batting": "Right-handed",
+  "bowling": "Right-arm leg and off spin",
+  "asOf": "Final career figures (retired 2013)",
+  "source": "ESPNcricinfo career record",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    200,
+    "15,921",
+    "53.78",
+    51
+   ],
+   [
+    "ODI",
+    463,
+    "18,426",
+    "44.83",
+    49
+   ],
+   [
+    "T20I",
+    1,
+    "10",
+    "10.00",
+    0
+   ]
+  ],
+  "achievements": [
+   "Only player with 100 international centuries",
+   "Most runs in Test and ODI cricket",
+   "2011 World Cup winner"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "abd",
+  "name": "AB de Villiers",
+  "nationality": "South Africa",
+  "flag": "assets/flags/rsa.svg",
+  "role": "Batter / wicketkeeper",
+  "batting": "Right-handed",
+  "bowling": "Right-arm medium",
+  "asOf": "Final career figures (retired 2018)",
+  "source": "ESPNcricinfo career record",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    114,
+    "8,765",
+    "50.66",
+    22
+   ],
+   [
+    "ODI",
+    228,
+    "9,577",
+    "53.50",
+    25
+   ],
+   [
+    "T20I",
+    78,
+    "1,672",
+    "26.12",
+    0
+   ]
+  ],
+  "achievements": [
+   "Fastest ODI century: 31 balls",
+   "Three-time ICC ODI Player of the Year",
+   "Famous for 360-degree stroke play"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "bumrah",
+  "name": "Jasprit Bumrah",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Fast bowler",
+  "batting": "Right-handed",
+  "bowling": "Right-arm fast",
+  "asOf": "19 December 2026",
+  "source": "ICC player page",
+  "headers": [
+   "Format",
+   "Matches",
+   "Wickets",
+   "Average",
+   "Best"
+  ],
+  "stats": [
+   [
+    "Test",
+    54,
+    241,
+    "20.18",
+    "6/27"
+   ],
+   [
+    "ODI",
+    94,
+    156,
+    "23.94",
+    "6/19"
+   ],
+   [
+    "T20I",
+    100,
+    126,
+    "18.21",
+    "4/15"
+   ]
+  ],
+  "achievements": [
+   "2024 and 2026 T20 World Cup winner",
+   "ICC Men's Cricketer of the Year 2024",
+   "First India bowler with 100 wickets in all three formats"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "root",
+  "name": "Joe Root",
+  "nationality": "England",
+  "flag": "assets/flags/eng.svg",
+  "role": "Batter",
+  "batting": "Right-handed",
+  "bowling": "Right-arm off break",
+  "asOf": "21 December 2026",
+  "source": "Wikipedia (ESPNcricinfo figures)",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    170,
+    "14,445",
+    "50.86",
+    42
+   ],
+   [
+    "ODI",
+    202,
+    "8,101",
+    "50.00",
+    20
+   ]
+  ],
+  "achievements": [
+   "2019 World Cup winner",
+   "England Test captain",
+   "Over 14,000 Test runs"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "mandhana",
+  "name": "Smriti Mandhana",
+  "nationality": "India",
+  "flag": "assets/flags/ind.svg",
+  "role": "Opening batter",
+  "batting": "Left-handed",
+  "bowling": "Right-arm off break",
+  "asOf": "26 December 2026",
+  "source": "ICC player page",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Average",
+   "100s"
+  ],
+  "stats": [
+   [
+    "Test",
+    10,
+    "917",
+    "53.94",
+    2
+   ],
+   [
+    "ODI",
+    126,
+    "5,686",
+    "48.19",
+    15
+   ],
+   [
+    "T20I",
+    183,
+    "4,931",
+    "31.01",
+    2
+   ]
+  ],
+  "achievements": [
+   "Leading run-scorer in women's international cricket",
+   "2025 Women's ODI World Cup winner",
+   "Centuries in all three formats"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ },
+ {
+  "id": "perry",
+  "name": "Ellyse Perry",
+  "nationality": "Australia",
+  "flag": "assets/flags/aus.svg",
+  "role": "All-rounder",
+  "batting": "Right-handed",
+  "bowling": "Right-arm fast-medium",
+  "asOf": "10 March 2026",
+  "source": "Wikipedia (ESPNcricinfo figures)",
+  "headers": [
+   "Format",
+   "Matches",
+   "Runs",
+   "Wickets",
+   "Bat avg"
+  ],
+  "stats": [
+   [
+    "Test",
+    15,
+    "1,006",
+    39,
+    "59.17"
+   ],
+   [
+    "ODI",
+    165,
+    "4,504",
+    166,
+    "48.43"
+   ],
+   [
+    "T20I",
+    171,
+    "2,201",
+    126,
+    "30.15"
+   ]
+  ],
+  "achievements": [
+   "Multiple World Cup titles with Australia",
+   "Also played international football for Australia",
+   "One of the greatest all-rounders in the game"
+  ],
+  "photo": "",
+  "photoCredit": ""
+ }
+]

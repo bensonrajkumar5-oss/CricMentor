@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cricket News | CricMentor</title>
+<meta name="description" content="Cricket news by category, plus optional live headlines from a public API.">
+<meta property="og:title" content="Cricket News | CricMentor">
+<meta property="og:description" content="Cricket news by category, plus optional live headlines from a public API.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('cm-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-page="news">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="40" height="40"><span>Cric<b>Mentor</b></span></a>
+<nav aria-label="Main"><ul id="menu"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="academy.html" data-i18n="nav.academy">Academy</a></li><li><a href="tips.html" data-i18n="nav.tips">Tips</a></li><li><a href="news.html" data-i18n="nav.news" aria-current=page>News</a></li><li><a href="matches.html" data-i18n="nav.matches">Matches</a></li><li><a href="rules.html" data-i18n="nav.rules">Rules</a></li><li><a href="players.html" data-i18n="nav.players">Players</a></li><li><a href="field.html" data-i18n="nav.field">Field</a></li><li><a href="quiz.html" data-i18n="nav.quiz">Quiz</a></li><li><a href="dictionary.html" data-i18n="nav.dictionary">Dictionary</a></li><li><a href="about.html" data-i18n="nav.about">About</a></li></ul></nav>
+<div class="tools">
+<button type="button" id="searchBtn" aria-label="Search the site">🔍</button>
+<button type="button" id="langBtn" aria-label="Switch language">தமிழ்</button>
+<button type="button" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+<button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1 data-i18n="news.title">Cricket News</h1><p data-i18n="news.sub">Dated stories from our news file. Items marked SAMPLE are invented.</p></div></section><section class="section"><div class="wrap"><div class="filters" id="newsFilter" role="group" aria-label="News category"></div><div id="newsGrid" class="grid"><p class="loading">Loading…</p></div></div></section><section class="section alt"><div class="wrap"><div class="sec-head"><h2 data-i18n="news.live">Live headlines (optional)</h2></div><p class="notice">Fetched on request from the public GDELT news index (no key). Headlines come from third-party sites and are not checked by CricMentor.</p><button type="button" class="btn" id="liveNewsBtn">Load live headlines</button><ul id="liveNews" class="linklist" aria-live="polite"></ul></div></section>
+</main>
+<footer class="site-footer"><div class="wrap cols">
+<div><a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="40" height="40"><span>Cric<b>Mentor</b></span></a><p data-i18n="tagline">Learn Cricket. Master Skills. Stay Updated.</p></div>
+<div><h3 data-i18n="foot.learn">Learn</h3><a href="academy.html" data-i18n="nav.academy">Academy</a><a href="tips.html" data-i18n="nav.tips">Tips</a><a href="rules.html" data-i18n="nav.rules">Rules</a><a href="dictionary.html" data-i18n="nav.dictionary">Dictionary</a></div>
+<div><h3 data-i18n="foot.follow">Follow the game</h3><a href="news.html" data-i18n="nav.news">News</a><a href="matches.html" data-i18n="nav.matches">Matches</a><a href="players.html" data-i18n="nav.players">Players</a></div>
+<div><h3 data-i18n="foot.more">More</h3><a href="quiz.html" data-i18n="nav.quiz">Quiz</a><a href="field.html" data-i18n="nav.field">Field</a><a href="about.html" data-i18n="nav.about">About</a><a href="academy.html?view=saved" data-i18n="saved">Saved lessons</a></div>
+</div><p class="wrap small">© <span id="year"></span> CricMentor. An educational college project. Original illustrations; sample data is labelled.</p></footer>
+<button type="button" id="toTop" aria-label="Back to top">↑</button>
+<dialog id="searchDlg" aria-label="Site search"><form method="dialog"><input id="searchInput" type="search" placeholder="Search lessons, news, rules, terms, players…" autocomplete="off" aria-label="Search"><button aria-label="Close search">✕</button></form><div id="searchResults" aria-live="polite"></div></dialog>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+
+</body></html>
