@@ -1,0 +1,132 @@
+{
+ "sample": true,
+ "note": "All teams, venues and scores here are invented sample data.",
+ "matches": [
+  {
+   "id": 1,
+   "format": "T20",
+   "status": "upcoming",
+   "datetime": "2027-01-03T19:00:00+05:30",
+   "venue": "Harbour Oval",
+   "teams": [
+    {
+     "name": "Marina Mariners",
+     "flag": "assets/flags/mar.svg"
+    },
+    {
+     "name": "Hill Hawks",
+     "flag": "assets/flags/hhk.svg"
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 2,
+   "format": "One-day",
+   "status": "upcoming",
+   "datetime": "2027-01-09T14:00:00+05:30",
+   "venue": "Riverside Ground",
+   "teams": [
+    {
+     "name": "River Kings",
+     "flag": "assets/flags/riv.svg"
+    },
+    {
+     "name": "Desert Falcons",
+     "flag": "assets/flags/des.svg"
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 3,
+   "format": "Two-day",
+   "status": "upcoming",
+   "datetime": "2027-01-16T09:30:00+05:30",
+   "venue": "Summit Park",
+   "teams": [
+    {
+     "name": "Hill Hawks",
+     "flag": "assets/flags/hhk.svg"
+    },
+    {
+     "name": "Desert Falcons",
+     "flag": "assets/flags/des.svg"
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 4,
+   "format": "T20",
+   "status": "completed",
+   "datetime": "2026-12-27T19:00:00+05:30",
+   "venue": "Harbour Oval",
+   "teams": [
+    {
+     "name": "Marina Mariners",
+     "flag": "assets/flags/mar.svg",
+     "runs": 164,
+     "wickets": 7,
+     "overs": "20.0"
+    },
+    {
+     "name": "River Kings",
+     "flag": "assets/flags/riv.svg",
+     "runs": 166,
+     "wickets": 8,
+     "overs": "20.0"
+    }
+   ],
+   "result": "River Kings won by 2 wickets"
+  },
+  {
+   "id": 5,
+   "format": "T20",
+   "status": "completed",
+   "datetime": "2026-12-25T14:00:00+05:30",
+   "venue": "Dune Stadium",
+   "teams": [
+    {
+     "name": "Desert Falcons",
+     "flag": "assets/flags/des.svg",
+     "runs": 151,
+     "wickets": 4,
+     "overs": "18.3"
+    },
+    {
+     "name": "Hill Hawks",
+     "flag": "assets/flags/hhk.svg",
+     "runs": 150,
+     "wickets": 9,
+     "overs": "20.0"
+    }
+   ],
+   "result": "Desert Falcons won by 6 wickets"
+  },
+  {
+   "id": 6,
+   "format": "One-day",
+   "status": "completed",
+   "datetime": "2026-12-20T09:30:00+05:30",
+   "venue": "Summit Park",
+   "teams": [
+    {
+     "name": "Hill Hawks",
+     "flag": "assets/flags/hhk.svg",
+     "runs": 248,
+     "wickets": 6,
+     "overs": "50.0"
+    },
+    {
+     "name": "River Kings",
+     "flag": "assets/flags/riv.svg",
+     "runs": 207,
+     "wickets": 10,
+     "overs": "44.2"
+    }
+   ],
+   "result": "Hill Hawks won by 41 runs"
+  }
+ ]
+}
