@@ -1,5 +1,0 @@
-{
- "liveScoresUrl": "",
- "liveRefreshSeconds": 60,
- "newsApiUrl": "https://api.gdeltproject.org/api/v2/doc/doc?query=cricket%20sourcelang:english&mode=ArtList&maxrecords=12&format=json&sort=DateDesc"
-}
